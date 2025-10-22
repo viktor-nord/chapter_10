@@ -1,0 +1,4 @@
+In Python you can read a file
+In Python you can edit a text
+In Python you can create a class
+In Python you can have fun
